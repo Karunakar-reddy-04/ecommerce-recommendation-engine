@@ -1,0 +1,10 @@
+{
+  "name": "preference-updater-lambda",
+  "version": "1.0.0",
+  "description": "AWS Lambda function to process user behavior events from Kafka and update LLM preference embeddings",
+  "main": "handler.js",
+  "dependencies": {
+    "openai": "^4.20.1",
+    "pg": "^8.11.3"
+  }
+}

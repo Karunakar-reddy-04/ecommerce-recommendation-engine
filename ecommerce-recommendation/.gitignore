@@ -1,0 +1,13 @@
+node_modules/
+target/
+.env
+*.log
+.DS_Store
+build/
+dist/
+*.class
+*.jar
+!app.jar
+.idea/
+*.iml
+coverage/
